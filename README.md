@@ -1,7 +1,7 @@
 
 <p align="center">
   <a href="https://github.com/Arrini">
-    <img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0A0A0A,100:A21517&height=220&section=header&text=Arrini%20Rajan&fontSize=80&fontColor=FFFFFF&animation=fadeIn&fontAlignY=42&desc=Cybersecurity%20Student%20%C2%B7%20Aspiring%20Security%20Analyst&descSize=20&descAlignY=64" width="100%" />
+    <img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0A0A0A,100:A21517&height=220&section=header&text=Arrini%20Rajan&fontSize=80&fontColor=FFFFFF&animation=fadeIn&fontAlignY=42&desc=Cybersecurity%20Student&descSize=20&descAlignY=64" width="100%" />
   </a>
   <img src="https://readme-typing-svg.demolab.com?font=VT323&size=34&duration=2000&pause=1600&color=E5EE4E&background=0A0A0A&center=true&vCenter=true&width=854&height=64&lines=%3E+Exploring+the+world+of+cybersecurity.;%3E+Learning.+Building.+Securing.;%3E+Turning+curiosity+into+skills." width="100%" />
 </p>
